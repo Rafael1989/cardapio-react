@@ -1,0 +1,104 @@
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    backdrop-filter: blur(4px);
+    z-index: 1000;
+}
+
+.modal-body {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+
+    width: 480px;
+    max-width: 95%;
+
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+
+    animation: fadeIn 0.2s ease-in-out;
+}
+
+.modal-body h2 {
+    margin-bottom: 24px;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.modal-body label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #555;
+}
+
+.modal-body input {
+    width: 100%;
+    padding: 14px;
+
+    border-radius: 12px;
+    border: 1px solid #ddd;
+
+    font-size: 14px;
+
+    margin-bottom: 18px;
+
+    transition: all 0.2s ease;
+}
+
+.modal-body input:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+}
+
+.btn-secondary {
+    width: 100%;
+    padding: 14px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #4f46e5;
+    color: white;
+
+    font-weight: 600;
+    font-size: 15px;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+    background: #4338ca;
+    transform: translateY(-2px);
+}
+
+.input-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-body .btn-secondary {
+    position: relative;   /* 🔥 força sair do fixed */
+    bottom: auto;
+    margin-top: 20px;
+}
+
+.btn-secondary {
+    width: 60%;
+    max-width: 250px;
+    align-self: center;
+}
